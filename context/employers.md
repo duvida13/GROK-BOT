@@ -651,3 +651,9 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 ## Added 2026-11-28
 - Langset Rope Access AS | Norway | profile https://karrierestart.no/ledig-stilling/995427 (open application, rolling) | last checked 2026-11-28 | evergreen intake, contact Svein Olav Høysæther.
 - Global Recruitment Group (UK recruiter, Argyll vegetation rope work) | jobbird.com/uk/job/26347919-rope-access-technician | last checked 2026-11-28 | needs PA1/PA6; not listed.
+
+## Added 2026-11-29
+- Tayda Vertical S.L. | Spain | via https://ttrinternational.com/ofertas-de-empleo/oferta-de-empleo-irata-trabajos-verticales-anetva/ | last checked 2026-11-29 | safety lines, PV, roofs; IRATA or ANETVA.
+- Alpha Jobs (agency, Sheffield/Dunfermline/Midlands offices) | UK | https://jobs.alphajobs.net | last checked 2026-11-29 | IRATA L1 temp contracts (CSCS needed).
+- GP Solution (aggregator, RTS Wind copies) | PL/DE | https://gpsolution.app | last checked 2026-11-29 | sign-in to apply.
+- Luxcontrol S.A. (Belvaux, LU) | https://fr.jobs.lu/ApplyForJob.aspx?Id=290898 | rope access inspector; not verified (page stalled), not listed.
