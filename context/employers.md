@@ -657,3 +657,12 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Alpha Jobs (agency, Sheffield/Dunfermline/Midlands offices) | UK | https://jobs.alphajobs.net | last checked 2026-11-29 | IRATA L1 temp contracts (CSCS needed).
 - GP Solution (aggregator, RTS Wind copies) | PL/DE | https://gpsolution.app | last checked 2026-11-29 | sign-in to apply.
 - Luxcontrol S.A. (Belvaux, LU) | https://fr.jobs.lu/ApplyForJob.aspx?Id=290898 | rope access inspector; not verified (page stalled), not listed.
+
+## Added 2026-11-30
+- Cowstail (board) | UK/EU | https://cowstail.app/jobs | last checked 2026-11-30 | trade-group posts with 'Open until' date; detail pages load without login; apply = contact the poster in app.
+- STRONG TOWER, LDA | PT (Setúbal) | https://www.net-empregos.com/16296549/pintor-de-fachadas-com-experiencia-em-trabalhos-por-rapel-m-f/ | last checked 2026-11-30 | façade painter by rapel; apply by email.
+- Umana (agency, Roma) | IT | https://www.lavoratorio.it/annuncio-lavoro/operaio-lavorazioni-in-quota-roma/22128784.html | last checked 2026-11-30 | modulo A rope attestato; valid to 4 Dec.
+- Lavoropiù (Roma branch) | IT | https://roma.bakeca.it/dettaglio/operai-produzione-qualita/operatoretrice-su-fune-z46g301088146 | last checked 2026-11-30 | bakeca; repost 28 Nov.
+- Edilfix (Padova) | IT | https://jobmonster.it/it/jobs/muratori-su-fune-con-esperienza---padova-padova-285704/ | last checked 2026-11-30 | patentino per lavori su fune.
+- Verticalia Italia Srl | IT | https://www.verticaliaitalia.it/lavora-con-noi | last checked 2026-11-30 | spontaneous applications IRATA L1-L3, lavoro@verticaliaitalia.it (from the page; never contact); page returned 500 to our fetch, so watch only.
+- Evolc Jobs / Baltic DIA Rotterdam, Sutro, SAT: already in ledger.
