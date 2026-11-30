@@ -666,3 +666,8 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Edilfix (Padova) | IT | https://jobmonster.it/it/jobs/muratori-su-fune-con-esperienza---padova-padova-285704/ | last checked 2026-11-30 | patentino per lavori su fune.
 - Verticalia Italia Srl | IT | https://www.verticaliaitalia.it/lavora-con-noi | last checked 2026-11-30 | spontaneous applications IRATA L1-L3, lavoro@verticaliaitalia.it (from the page; never contact); page returned 500 to our fetch, so watch only.
 - Evolc Jobs / Baltic DIA Rotterdam, Sutro, SAT: already in ledger.
+
+## Added 2026-12-01
+- Bossard & Geiser GmbH | Switzerland | https://bossard-geiser.ch/jobs | last checked 2026-12-01 (Monteur L1 mandatory; Projektleiter L3 role also listed)
+- OCEANE Intérim | France | via offredemploi.fr (no own careers URL confirmed) | last checked 2026-12-01
+- Altix AG | Switzerland | https://www.altix.ch/news | last checked 2026-12-01 (German, dated July)
