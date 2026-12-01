@@ -1,10 +1,14 @@
 # Employers memory
 
-Growing list of firms that hire rope access in Europe. Memory only — never invent URLs. Last updated 2026-11-11.
+Growing list of firms that hire rope access in Europe. Memory only — never invent URLs. Last updated 2026-12-02.
 
 | Employer | Country | Careers / contact URL if seen | Last checked | Note |
 |---|---|---|---|---|
-| WISAG Produktionsservice GmbH | DE | https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a68253001-S | 2026-11-07 | NEW Sat: Industriekletterer Industriereinigung Schwarzheide |
+| Skyworkers BV | BE | https://www.skyworkers.be/jobs/rope-access-technician-touwtechnieker | 2026-12-02 | NEW Wed: Rope Access Technician / Touwtechnieker, Herentals. Employer page. Basic Dutch or English. IRATA and VCA not required; they train. Licence B. Apply form on the page. JobFunders copy is a mirror. |
+| RTS Wind AG | DE | https://jobs.rts-wind.de/stellenangebote/Industriekletterer-m-w-d-Rotorblattreparaturen-Duisburg-RTS-Wind-AG--474279149 | 2026-12-02 | NEW Wed: Industriekletterer rotor-blade repair, Duisburg (474279149) and Erfurt (505039825), datePosted 1 Dec 2026. German. FISAT or IRATA. Blade stretch. |
+| LIP Industrie Technique et Nucléaire | FR | https://www.hellowork.com/fr-fr/emplois/86041097.html | 2026-12-02 | REPOSTED Wed: cordiste urbain/industrie campaign (Paris lead). October ids were closed. New ids 1 Dec: Toulon 86041079, Marseille 86041086, Bordeaux 86041089, Marseille couvreur 86041100, Fos 86041109, Nice 86041114. CQP1/2 or CATC. |
+| Solano Intérim (Toulon) | FR | https://www.hellowork.com/fr-fr/emplois/86065029.html | 2026-12-02 | NEW Wed: cordiste couvreur Toulon; CQP; separate from the live Avignon card 85346736 |
+| WISAG Produktionsservice GmbH | DE | https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a68253001-S | 2026-12-02 | Closed Wed: Bundesagentur page HTTP 410 |
 | INDUVARO GmbH | DE | https://www.arbeitsagentur.de/jobsuche/jobdetail/19155-02d9a15f_JB5258176-S | 2026-11-07 | NEW Sat: Industriekletterer als Industriereiniger |
 | BUCHEN EnergyServices GmbH | DE | https://www.arbeitsagentur.de/jobsuche/jobdetail/14332-00002f2a88c001-S | 2026-11-07 | NEW Sat: Aufsichtsführender Höhenarbeiter / Industriekletterer |
 | Artus Interim (Guadeloupe) | FR (971) | https://www.hellowork.com/fr-fr/emplois/85237308.html | 2026-11-07 | NEW Sat: Cordiste Basse-Terre; CQP/CATC; DOM |
