@@ -671,3 +671,5 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Bossard & Geiser GmbH | Switzerland | https://bossard-geiser.ch/jobs | last checked 2026-12-01 (Monteur L1 mandatory; Projektleiter L3 role also listed)
 - OCEANE Intérim | France | via offredemploi.fr (no own careers URL confirmed) | last checked 2026-12-01
 - Altix AG | Switzerland | https://www.altix.ch/news | last checked 2026-12-01 (German, dated July)
+
+- Skyworkers BV | Belgium | https://www.skyworkers.be/vacatures | last checked 2026-12-02 (Herentals; job page /jobs/rope-access-technician-touwtechnieker)

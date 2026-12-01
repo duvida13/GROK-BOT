@@ -481,3 +481,9 @@
 - CH/AT web search (DE/EN/FR) found only one new employer ad: Bossard & Geiser Monteur (employer page live; jobscout24 mirror 404). Alkana L2 ad exists only as aggregator mirror (job-room.ch origin); watch for employer page.
 - Cowstail now carries non-European ads (UAE, Taiwan, Saudi, US, AU, CA): out of scope, not ledgered.
 - Techniques: web search with country-specific German terms (Industriekletterer, Seilzugangstechnik, Höhenarbeiter) works for AT/CH; jobs.ch detail URLs redirect to category listings when closed (false 'live').
+
+## 2026-12-02 (Wednesday, BE/DK/AT rotation)
+- Full pass (1,102 URLs): 15 live rows flipped (HelloWork validThrough 1 Dec x6, Muehlhan/WISAG 410, Océlian redirect, GREKOM expired, others unverified). Closed->ok hits (134) ignored as aggregator/board false positives.
+- New: Skyworkers Herentals (BE; via search 'rope access technician Belgium Antwerp vacature', employer page found from skyworkers.be/vacatures), RTS Wind Duisburg + Erfurt (jobs.rts-wind.de, datePosted 1 Dec).
+- DK: jobleads lists SynerData Esbjerg / WaveSolutions Aalborg but only on aggregator (403), not listed. skywork.dk no new vacancy.
+- Technique: employer /vacatures pages expose the real job link when board mirrors (jobfunders) lack the employer URL.
