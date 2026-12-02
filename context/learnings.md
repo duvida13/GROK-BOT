@@ -487,3 +487,10 @@
 - New: Skyworkers Herentals (BE; via search 'rope access technician Belgium Antwerp vacature', employer page found from skyworkers.be/vacatures), RTS Wind Duisburg + Erfurt (jobs.rts-wind.de, datePosted 1 Dec).
 - DK: jobleads lists SynerData Esbjerg / WaveSolutions Aalborg but only on aggregator (403), not listed. skywork.dk no new vacancy.
 - Technique: employer /vacatures pages expose the real job link when board mirrors (jobfunders) lack the employer URL.
+
+## 2026-12-03 (Thursday, IE/CZ/PT/LV rotation)
+- Full pass (1,107 URLs): 6 live rows flipped (Cowstail UT Romania deadline 2 Dec; 3 Cowstail rows gone from listing; teton.pl unreachable; InfoJobs Valencia 403). Closed->ok hits ignored (HelloWork mirrors, net-empregos archive).
+- New: 36 HelloWork cordiste cards with new ids (search k=cordiste pages 1-3 plus k=IRATA; diff of ids against ledger), Cowstail Vestas blade spot repair + North Sea rigger (cowstail.app/jobs diff), OEG L3 blade (contractorjobs.oeg.group, L3).
+- IE/CZ/PT/LV web searches: only already-tracked items (zlana.cz, pracenalane.cz, vyskoveprace-ds.cz evergreen, Workalp, NextSolutions, Aerogate irdarbs, TNSP Marupe closed 19 Nov on izdosies though kurdarbs still shows it) or LinkedIn-only (Rotta Solutions PT, Agua-Clean IE, Ireland wind farm L1/L3). eurojobs.com L3 supervisor Dublin is Cloudflare 403.
+- Traps: Encon Meltham L1 on The Sun Jobs is dated 1 Dec but says start Monday 16th November (same ad as Contractor UK 529754, not new). Cowstail detail pages stay HTTP 200 after an ad leaves the listing: treat 'not on /jobs' as closed. rodopi.de job URL 404. Windspellers Stowen already closed.
+- Technique: cowstail.app/jobs ids diffed against ledger; HelloWork search pages list unseen ids daily (daily id swap).

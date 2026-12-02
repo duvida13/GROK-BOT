@@ -673,3 +673,6 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Altix AG | Switzerland | https://www.altix.ch/news | last checked 2026-12-01 (German, dated July)
 
 - Skyworkers BV | Belgium | https://www.skyworkers.be/vacatures | last checked 2026-12-02 (Herentals; job page /jobs/rope-access-technician-touwtechnieker)
+
+- Cowstail UK listing | United Kingdom | https://cowstail.app/jobs | last checked 2026-12-03 (diff ids each run; non-European ads out of scope)
+- OEG contractor jobs | UK/EU/APAC | https://contractorjobs.oeg.group | last checked 2026-12-03 (L3 blade repair from Feb 2027; validThrough 2026-12-15)
