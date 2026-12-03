@@ -494,3 +494,9 @@
 - IE/CZ/PT/LV web searches: only already-tracked items (zlana.cz, pracenalane.cz, vyskoveprace-ds.cz evergreen, Workalp, NextSolutions, Aerogate irdarbs, TNSP Marupe closed 19 Nov on izdosies though kurdarbs still shows it) or LinkedIn-only (Rotta Solutions PT, Agua-Clean IE, Ireland wind farm L1/L3). eurojobs.com L3 supervisor Dublin is Cloudflare 403.
 - Traps: Encon Meltham L1 on The Sun Jobs is dated 1 Dec but says start Monday 16th November (same ad as Contractor UK 529754, not new). Cowstail detail pages stay HTTP 200 after an ad leaves the listing: treat 'not on /jobs' as closed. rodopi.de job URL 404. Windspellers Stowen already closed.
 - Technique: cowstail.app/jobs ids diffed against ledger; HelloWork search pages list unseen ids daily (daily id swap).
+
+## 2026-12-04 (Friday, PL/RO rotation)
+- Full pass (1,148 URLs): SPIE Bremen blade/Industriekletterer rows and YMatch L3 now 302 to listing; 4 more expired-deadline (HelloWork x3, reed); Totaljobs estimator 410; Cowstail rows past 'Open until' (Norwich, London, Bremen L3) and Amsterdam electrician marked closed. Web search snippets can show a SPIE ad that is already redirecting: trust the live fetch.
+- New: 7 HelloWork cordiste cards (id diff on k=cordiste/IRATA pages), 2 Cowstail UK (Vestas spot-repair re-post with new id, vegetation clearance), Deutsche Windtechnik second Bremen posting id 67951452, ELTUR-SERWIS Opole on pracuj.pl, Temporis Nice (apply form on page).
+- PL/RO: Climbex Opole and Yees already tracked; Romanian hits were ANOFM mirrors/aggregators (angajat.ro, BeBee 403) so not listed; Vinde TT Norway ad expired in June.
+- Technique: cowstail.app/jobs listing also shows ads already past 'Open until'; check each detail page for 'This job closed' or the Open until date.

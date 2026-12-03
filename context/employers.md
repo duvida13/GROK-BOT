@@ -676,3 +676,6 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 
 - Cowstail UK listing | United Kingdom | https://cowstail.app/jobs | last checked 2026-12-03 (diff ids each run; non-European ads out of scope)
 - OEG contractor jobs | UK/EU/APAC | https://contractorjobs.oeg.group | last checked 2026-12-03 (L3 blade repair from Feb 2027; validThrough 2026-12-15)
+
+- ELTUR-SERWIS Opole | Poland | https://www.pracuj.pl (job 1005230370) | last checked 2026-12-04 (4 vacancies, valid to 19 Dec)
+- Temporis Cagnes-sur-Mer | France | https://www.temporis-franchise.fr/offres-emploi | last checked 2026-12-04 (cordiste Nice CDD)
