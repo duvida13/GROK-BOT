@@ -500,3 +500,8 @@
 - New: 7 HelloWork cordiste cards (id diff on k=cordiste/IRATA pages), 2 Cowstail UK (Vestas spot-repair re-post with new id, vegetation clearance), Deutsche Windtechnik second Bremen posting id 67951452, ELTUR-SERWIS Opole on pracuj.pl, Temporis Nice (apply form on page).
 - PL/RO: Climbex Opole and Yees already tracked; Romanian hits were ANOFM mirrors/aggregators (angajat.ro, BeBee 403) so not listed; Vinde TT Norway ad expired in June.
 - Technique: cowstail.app/jobs listing also shows ads already past 'Open until'; check each detail page for 'This job closed' or the Open until date.
+
+## 2026-12-05 (Saturday, catch-up + full re-verification)
+- Full pass (1,165 URLs): live->unverified/closed: Roma Tiburtina (annuncio scaduto), Carl Personal arbeitsagentur 410, alpinjet.pl and evolc timeouts, two InfoJobs 403. The crude verifier reports many closed board rows (net-empregos, francetravail, HelloWork) as 'ok' because the page loads; do not reopen them without a content check.
+- New: 5 Cowstail ads (UK offshore wind riggers x2 closing same day, Blade Repair 2027 season, laggers, Cyprus NDT) and 7 HelloWork cordiste/Luxembourg cards by id diff. Cowstail: listing shows 'Open until' dates; two ads were already past (4 Dec).
+- Cowstail UK offshore ads ask UK right to work: flag to Luis.
