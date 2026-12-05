@@ -505,3 +505,9 @@
 - Full pass (1,165 URLs): live->unverified/closed: Roma Tiburtina (annuncio scaduto), Carl Personal arbeitsagentur 410, alpinjet.pl and evolc timeouts, two InfoJobs 403. The crude verifier reports many closed board rows (net-empregos, francetravail, HelloWork) as 'ok' because the page loads; do not reopen them without a content check.
 - New: 5 Cowstail ads (UK offshore wind riggers x2 closing same day, Blade Repair 2027 season, laggers, Cyprus NDT) and 7 HelloWork cordiste/Luxembourg cards by id diff. Cowstail: listing shows 'Open until' dates; two ads were already past (4 Dec).
 - Cowstail UK offshore ads ask UK right to work: flag to Luis.
+
+## 2026-12-06 (Sunday, catch-up + full re-verification)
+- Full pass (651 URLs, live/unverified/recent-closed): 16 live->closed (mostly HelloWork 'n'est plus disponible'), 4 live->unverified, 14 unverified->live. Cowstail off-listing/past Open-until rows closed (hmhuqb8xnk, tnaeyhmxv6).
+- New: 11 unseen Cowstail ids, only 2 listed (UK L1 vegetation clearance Walworth, offshore welder stretch); rest L3/India/UAE/Australia.
+- Broken: HelloWork mot-cles_cordiste.html search URL now 404 (needs new URL pattern); no discovery by web search this run.
+- Sunday health check: ledger 1,489 rows (563 live / 836 closed / 55 unverified / 35 expired-deadline).
