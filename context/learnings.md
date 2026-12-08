@@ -518,3 +518,12 @@
 - Italy: jobijoba.it /it/ricerca 404; applavoro search noise only; web search gave FVG region page (GlobalTec Trieste), Eurojobs EdiliziAcrobatica (403). Altertec Aragón found via ES web query.
 - Search snapshots can be stale: Rodopi, KAEFER Hamburg (rapidjob says no longer vacant), Max Bögl fuchsjobs were closed on fetch.
 - Ledger after run: 1,499 rows (556 live / 837 closed / 70 unverified / 35 expired-deadline).
+
+## 2026-12-09 (Wednesday, BE/DK/AT light + NL/DE/FR/ES/UK/NO)
+- No digest was published for 8 Dec; this run covers the gap. The 2-day reminder point for the 10 Dec deadlines (Sky'cord Saint-Ouen-l'Aumône, Proxima Le Beausset, Cowstail quxjfszhbf) fell on 8 Dec, so those are mentioned as "closing sooner" in the 9 Dec digest.
+- Re-verified 1,434 URLs: 19 live->closed (6 Cowstail "This job closed", Deutsche Windtechnik x2 404, Jobbird x2 redirected to listing "verwijderd", Windspellers x2, StS-ISONOR 410, CAN Group 404, HelloWork 85360168, AlphaJobs 410, publi24/romjob 410, StudySmarter 410), 1 live->expired-deadline (Cowstail Reading downpipe, Open until 8 Dec), 6 live->unverified (finn.no x2 403, gears 403, bhs.wien IP block, gravitat/kaefer TLS errors).
+- anetva.org and regione.fvg.it fail TLS intermittently from the box; retry with curl --http1.1 / www host succeeded, so kept live.
+- Did not reopen closed/unverified rows that merely returned HTTP 200 (crude-verifier trap: francetravail, jobijoba, HelloWork mirrors, olx translation strings).
+- New: Groupe NA Teamtailor feed gave 3 "Formation Cordiste" training ads (7 Dec, paid CQP Initial, Feb 2027) = one campaign, one listed as stretch. GEV Recruitee feed gave "Complex Blade Repair Lead Technicians" (8 Dec), lead/blade stretch, listed in lower group. HelloWork: ~36 new Satis 7986xxxx evergreen ids (not logged), 7in Saint-Fons 86242901 and SIM Tours 75296376 logged only.
+- BE/DK/AT web search: only known items (Skyworkers, C.R.I., BTH, Sky-Work, ICS) or aggregator-only (jobkanal Anticimex, jobleads Vejle 403). Recruit.be Touwtechnieker validThrough 29 Nov passed.
+- Ledger after run: 1,504 rows (536 live / 856 closed / 76 unverified / 36 expired-deadline).
