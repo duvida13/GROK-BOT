@@ -527,3 +527,10 @@
 - New: Groupe NA Teamtailor feed gave 3 "Formation Cordiste" training ads (7 Dec, paid CQP Initial, Feb 2027) = one campaign, one listed as stretch. GEV Recruitee feed gave "Complex Blade Repair Lead Technicians" (8 Dec), lead/blade stretch, listed in lower group. HelloWork: ~36 new Satis 7986xxxx evergreen ids (not logged), 7in Saint-Fons 86242901 and SIM Tours 75296376 logged only.
 - BE/DK/AT web search: only known items (Skyworkers, C.R.I., BTH, Sky-Work, ICS) or aggregator-only (jobkanal Anticimex, jobleads Vejle 403). Recruit.be Touwtechnieker validThrough 29 Nov passed.
 - Ledger after run: 1,504 rows (536 live / 856 closed / 76 unverified / 36 expired-deadline).
+
+## 2026-12-10 (Thursday, IE/CZ/PT/LV long-tail)
+
+1. **Ledger re-check (604 URLs via box curl, 16 parallel; httpFetch is capped at 100 calls/run so use curl):** 15 rows flipped closed (HelloWork 'n'est plus disponible' x4 incl. Sky'cord/Actua/Toma/Temporis; Jobijoba 'offre expirée' x6; jobs.ch Bossard & Geiser; ARCTEC/Encon/Sonomatic 410). 76 rows 403/timeout left unchanged. net-empregos redirects to /nechk.html = bot check, NOT a closure; do not flip.
+2. **Yield:** 1 new (Matching Marines Rope Access Technician, Roosendaal, aging since May). IE results LinkedIn-only (watch: Agua-Clean Services, Niall McDonagh Rope Access Killarney, Wind Farms L1/L3 post); PT results aggregator-only (jobted JS wall, freehire Imperunica copy of known net-empregos row, simplyhired); prace.cz Techno Green 404; nyk.cz no vacancies; SPIE Wind 52216 filled; fuchsjobs RTS Bremen not available; rejobs/eurojobs Cloudflare.
+3. **Technique:** webSearch returns a links list inside results[0].content; parse with a regex on '^N. [title](url)'.
+- Ledger after run: 1504 rows (525 live / 871 closed / 72 unverified / 36 expired-deadline).
