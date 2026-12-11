@@ -545,3 +545,9 @@
 5. **Publish note:** ledger.csv (416 KB) and the 127 KB context files are too large to pass inline through the GitHub connector in one call, so today's ledger change is published as context/ledger_patch_2026-12-11.json + context/apply_ledger_patch_2026-12-11.py (same method as 12-06/12-07); apply it to get the 1,545-row ledger (550 live / 889 closed / 72 unverified / 34 expired-deadline). employers.md unchanged today except new employers below.
 - New employers: Glanz Industrial (Płock, PL, NDT/rope-access insulation, OLX), HighLife.Expert (Warsaw, PL), CGS Nordic AB careers (Göteborg, SE, jobb@cgsnordic.se), Bilfinger ISP Offshore Norway (Kårstø scaffolding via finn.no).
 - Ledger after run (after applying patch): 1,545 rows (550 live / 889 closed / 72 unverified / 34 expired-deadline).
+
+## 2026-12-12 (Saturday, light catch-up + full re-verification)
+
+1. **Re-check:** all 656 live/unverified/expired rows fetched from the box with a Python thread pool (httpFetch is capped at 100 calls per run, so use box curl/python for bulk checks). 43 flips. Gate false positive: the phrase "deaktiviert" matches cookie/nav text on seilwerker.at, zweiseil.at, daasgroup.pl, yees.com.pl, pemsa.ch: ignored, rows unchanged. Plain "expired" is too noisy; dropped.
+2. **Yield (7 new):** all from the Cowstail /jobs feed (9 new ids; Sri Lanka and US ads logged closed/out-of-region). Web search NL/EU returned only known employers; fenderbv.nl is the same ad as fenderbv.com.
+3. **Blocked:** many ANETVA/IT/DE hosts give SSL handshake errors from python urllib (status unchanged, not closed); 403 on finn.no, publi24, fenderbv.com, h2concepts.at; marktpro bot-check.
