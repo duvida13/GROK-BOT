@@ -558,3 +558,14 @@
 2. Yield: Cowstail index diff = 0 unseen ids. Muehlhan Wind Service Teamtailor feed (career.muehlhan.com/jobs.rss, 34 items) was not in ledger: 4 EU items listed (DK pre-assembly mechanical + paint, DE Enercon, PL WTT), UK/AU/forklift logged not listed. MarktPro Rotterdam agency ad (aging, 132 days) and SOCOTEC cordiste IRATA 2-3 added.
 3. Blocked: anetva.org SSL from box, publi24.ro 403, eurojobs Cloudflare. SPIE Wind rotor-blade ad says filled.
 4. Publish note: ledger.csv too large for inline push; apply context/apply_ledger_patch_2026-12-13.py (expects 1,555 lines = state after the 2026-12-12 run).
+
+## 2026-12-14 (Monday, IT long-tail + NL/DE/FR/ES/PT/UK/NO)
+
+1. **Re-check (614 live/unverified/expired URLs, python threads from the box):** 15 flips to closed/expired (Cowstail 'this job closed' x5, Cowstail visible 'Open until' passed x5 incl. Rotterdam IRATA welder, HelloWork validThrough passed x3, Bundesagentur 410 x2); 42 rows 403/SSL/406/429 moved to unverified. FALSE POSITIVE: Recruitee pages (GEV, Altrad) embed the string 'This confirmation link is no longer active' in page JSON; the phrase 'no longer active' must NOT be used on recruitee.com (use /api/offers instead). careers-page.com (ISLA) flaps 404/200 between requests; do not flip on one 404.
+2. **Yield (5 new):** OEG careers page found by web search 'IRATA Level 1 ... blade ... December 2026': Blade Repair Technician (Entry Level), posted 11 Dec, validThrough 2027-02-11, Apply Now route (best fit in weeks). IT: Acrobatica Building (Cecina) and I&G Edilizia su Fune evergreen CV intake pages. NL: Altrad Services Recruitee feed has 3 scaffolding (steigerbouw) ads, no rope access. FR: HelloWork 86166967 (TGH Éguilles).
+3. **No yield:** Muehlhan jobs.rss (all new ids are non-rope: electricians, managers, WTG techs), Swire feed (only Poland-based riggers), GEV feed (no new EU rope), Groupe NA rss (no new cordiste ids), emploi-cordiste index (2 new: arborist + test ad), IRATA jobs page (staff roles only).
+4. **Cowstail technique:** visible 'Open until D Mon' parsed per ad page (year: month >= June -> 2026, else 2027). Ads whose date has passed are expired-deadline even though the page still returns 200.
+5. **Blocked:** eurojobs (Cloudflare; Eosol Asturias IRATA technician closing 17 Jan 2027 is on watch list), simplyhired/bakeca/emprego24 403, LinkedIn 429.
+6. **Not listed (apply route not verifiable in static HTML):** ABRIX Marl (L3), Acrobatica Group Reggio Calabria, Service & Corde Paris, LaVerttical Moià (Catalan). Logged unverified.
+7. **Publish note:** ledger.csv / learnings.md / employers.md are too large to pass inline through the connector. Apply context/apply_ledger_patch_2026-12-14.py (expects 1,568 lines = state after the 2026-12-13 patch; result 1,580 lines) and append this section to learnings.md.
+- Ledger after patch: 1,579 rows (494 live / 960 closed / 100 unverified / 25 expired-deadline).
