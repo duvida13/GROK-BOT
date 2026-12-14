@@ -569,3 +569,13 @@
 6. **Not listed (apply route not verifiable in static HTML):** ABRIX Marl (L3), Acrobatica Group Reggio Calabria, Service & Corde Paris, LaVerttical Moià (Catalan). Logged unverified.
 7. **Publish note:** ledger.csv / learnings.md / employers.md are too large to pass inline through the connector. Apply context/apply_ledger_patch_2026-12-14.py (expects 1,568 lines = state after the 2026-12-13 patch; result 1,580 lines) and append this section to learnings.md.
 - Ledger after patch: 1,579 rows (494 live / 960 closed / 100 unverified / 25 expired-deadline).
+
+## 2026-12-15 (Tuesday, CH/AT long-tail + NL/blade searches)
+
+1. **Re-check (about 680 live/unverified/expired URLs from the box, 40 threads):** 8 closed/expired (HelloWork 'n'est plus disponible' x2 and validThrough x1, trovolavoro 410, Cowstail 'this job closed' x5 and Open-until passed x3), 4 timeouts/SSL moved to unverified, 11 previously unverified pages answered 200 with title tokens and were set back to live quietly. 20 'expired-deadline' rows answer 200 but are stale (hellowork/finn/kayroma/jobbland): left as expired-deadline.
+2. **Yield (14 new):** Cowstail index diff = 14 unseen ids (portfolio ads 'Riggers Portugal/Denmark', 'Pipefitters, Welders, Riggers Germany', Ireland x4, Aberdeen electrical x2, L3 x3, Australia blade x2, plater). OEG contractor board (contractorjobs.oeg.group/jobs.aspx pages 1-3, job URL pattern /job/<slug>-<id>.aspx, apply at /apply.aspx) produced 4 relevant new ads: ids 636, 639 (structural blade repair), 641 (EU BoP technicians), 642 (offshore wind painting/coating incl. rope access painters). These OEG ads are pool/register-interest campaigns without a deadline.
+3. **No yield:** Muehlhan jobs.rss (92 items; only non-rope or USA/L3 blade), Altrad Recruitee API (17 unseen ads, none rope access), CH web search (Bellini, Pemsa, Bossard & Geiser all already in ledger), NL web search (all in ledger; Bilfinger Height Specialists Rotterdam valid until 12 Mar 2027 per Jobmonitor).
+4. **Technique:** the Muehlhan feed 'unseen' check must filter by title keywords (rope, IRATA, blade, rigger, scaffold, climb) or every non-rope ad shows as new.
+5. **Blocked:** eurojobs (Cloudflare), LinkedIn, Indeed/Jooble, infojobs 403.
+6. **Publish note:** ledger.csv, learnings.md and employers.md are too large to pass inline through the connector. Apply context/apply_ledger_patch_2026-12-15.py (expects 1,580 lines = state after the 2026-12-14 patch; result 1,601 lines) and append this section to learnings.md.
+- Ledger after patch: 1,600 rows (515 live / 968 closed / 93 unverified / 24 expired-deadline).
