@@ -693,3 +693,10 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - OEG contractor board: https://contractorjobs.oeg.group/jobs.aspx (pages 1-3). Job URL pattern /job/<slug>-<id>.aspx, apply at /job/<slug>-<id>/apply.aspx. Pool campaigns for 2027 (blade repair, BoP technicians, offshore wind painting/coating incl. rope access painters). EU right-to-work required without sponsorship. Check every run.
 - Cowstail (https://cowstail.app/jobs): ads carry 'Open until D Mon' (year: month >= June -> 2026, else 2027). Use ids in the index to diff.
 - Bellini Personal AG mobile site (mobile.bellini.ch/M1133856): known Bellini Industriekletterer campaign (German only, Deutschschweiz).
+
+## 2026-12-16 additions
+- Crit Interim España ETT (Barcelona; shipyard client): Trabajos.com offer 1196606636, 5 vacancies, IRATA/vertical-work certificate required; JSON-LD validThrough 2027-02-14. Search 'técnico trabajos verticales IRATA oferta empleo'.
+- Bothier (Paris/Marseille cordiste firm, MASE): evergreen ad in emploi-cordiste.fr index (listing/technicien-cordiste-5), form at bothier.fr/offre-emploi-technicien-cordiste.html.
+- GoUpTower job board (gouptower.com/offers): wind/blade offers with free-account gate; Bladefence Blade Repair Technician 2027 is offer 63.
+- OEG contractor ads expose JSON-LD validThrough (check it; 641/642 expire 2026-12-17).
+- Biernat (Paris roofing/cordiste, France Travail 216VCKF, mirror reshotel.co 2157149): unverified, FT detail page is a JS shell.
