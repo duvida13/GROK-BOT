@@ -620,3 +620,10 @@
 6. **Blocked:** net-empregos.com (bot check 'nechk.html'), infojobs.net (403 bot check), publi24.ro, eurojobs, emprego24, bakeca, JobLeads, stepstone, karrierestart.no, LinkedIn, Indeed/Jooble.
 7. **Publish note:** `$file:/path` references inside CallDynamicTool arguments ARE expanded by CallDynamicTool before the call reaches the GitHub connector (verified 19 Dec: finds/2026-12-19.md pushed at 10,249 bytes). Large files (ledger 560 KB) can be pushed this way without pasting content.
 - Ledger after run: 1904 rows (792 live / 1013 closed / 58 unverified / 41 expired-deadline); 205 of them are HelloWork/other cards logged but not listed.
+
+## 2026-12-20 (Sunday full pass)
+1. **Full health pass (1,904 rows, curl_cffi, 8 threads):** 861 pages returned 200 with no closed phrase. 81 rows marked closed in the ledger still return 200 to the simple checker: Jobijoba IT/DE, olx.pl, HelloWork and Bilfinger soft pages ("Diese Stelle wurde leider bereits besetzt" / "deze vacature is al vervuld" appear in the cookie-consent area and the regex misses them). These rows were NOT flipped to live. A closed->live flip needs a fresh datePosted or a new id.
+2. **Real repost:** KAEFER Bremen Industriekletterer on StepStone, datePosted 2026-12-11.
+3. **GEV Recruitee slug rename:** experienced-blade-technicians-uk-europe-2027 now redirects to ...-based-in-the-uk-europe-2027. Same ad, so it stays quiet.
+4. **Box:** curl_cffi was missing after a box refresh. Reinstall it with pip install --user --break-system-packages curl_cffi.
+5. **Discovery diff:** the Teamtailor RSS for Muehlhan lists about 75 ids that are not in the ledger. None of them is a Europe rope-access role (they are wind techs, PMs and USA blade jobs), so they are not logged. Rigg-Access 10706/10712 are wind-turbine tech roles, not rope access.

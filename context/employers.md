@@ -711,3 +711,5 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 
 - 2026-12-19 HelloWork cordiste campaigns seen (French, stretch): Satis Jobs Center - Cordistes (Le Havre, Harnes, Dissay, Dunkerque, Paris 1er, Tourcoing), MOTIV INTERIM EVREUX (Rouen, Plérin), Adéquat (Villeurbanne), Solcis Nice, PNS Intérim Nice (mentions IRATA), Avantage Intérim (Notre-Dame-d'Oé), WellJob (Sanary), Temporis (Laître-sous-Amance), Advance Emploi (Tallone, re-issued 86637235), CAN (Bollène chef de chantier accès difficile, CDI) — https://www.hellowork.com/fr-fr/emploi/recherche.html?k=cordiste&st=date — last checked 2026-12-19; fetch with curl_cffi impersonate chrome124, <=5 threads.
 - 2026-12-19 Extreme Group (Porto, PT) — net-empregos.com/15824824/alpinista-industrial — Portuguese-language Alpinista Industrial ad dated 19 Aug 2026; net-empregos bot check blocks verification; candidate to re-check manually (PT native fits).
+
+- 2026-12-20: Rigg-Access /jobs/ ids 10706 (WTG techs Europe), 10712 (SG G4 UK offshore 2027), 10710 (blade repair Australia) seen; not rope-access/Europe-L1 relevant. GEV Recruitee slug renamed (see learnings).
