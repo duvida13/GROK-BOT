@@ -627,3 +627,13 @@
 3. **GEV Recruitee slug rename:** experienced-blade-technicians-uk-europe-2027 now redirects to ...-based-in-the-uk-europe-2027. Same ad, so it stays quiet.
 4. **Box:** curl_cffi was missing after a box refresh. Reinstall it with pip install --user --break-system-packages curl_cffi.
 5. **Discovery diff:** the Teamtailor RSS for Muehlhan lists about 75 ids that are not in the ledger. None of them is a Europe rope-access role (they are wind techs, PMs and USA blade jobs), so they are not logged. Rigg-Access 10706/10712 are wind-turbine tech roles, not rope access.
+
+## 2026-12-21 (Monday, Italy long-tail)
+1. **Re-check:** curl_cffi pass over 847 live/unverified rows. 426 stayed live; 2 closed (Gouptower Bladefence 410, one old arbeitsagentur); 2 Cowstail deadline expired. HelloWork returned 403 to the bulk pass for 361 rows (rate limit, not closure). Throttled single-thread re-check (2.5 s gap + retries) of the 72 HelloWork rows that were listed since 10 Dec or have a deadline before 5 Jan: 70 live, 2 closed (Montpellier 85736028, Nîmes 85742290). About 290 older HelloWork rows stay at their last status without a new last_seen.
+2. **Reposts:** OEG 639 (Structural Blade Repair) and OEG 638 (Blade Repair L3) were closed on 15 Dec and are live again with validThrough 2027-01-15, listed as REPOSTED. OEG 636/641/642 not changed.
+3. **Reminders:** HelloWork Annecy/Roscanvel/Bordeaux x2 (2d, valid to 23 Dec) and Nantes 85962043 (7d, valid to 28 Dec) verified by individual fetch.
+4. **Italy (Jobijoba /query/?what=<q>&sort=date&page=N, 7 queries x 2 pages):** 98 unseen ids, 85 logged. Four new employers listed (UP Agenzia Roma, Ediliziaerea Desio, Zena Costruzioni Genova, Openjobmetis Trieste). The rest are Acrobatica/Relizont/In Job campaign re-ids, ISLA Augusta IRATA L2/3 (not eligible), FAM Energy (piping/welding, not rope). Web search found helplavoro Padova (Relizont, deadline 25 Dec) and Umana Milano; both are the same leads as before.
+5. **Cowstail:** 10 new ids, all outside Europe (India x8, UAE, US Indiana); logged, not listed.
+6. **Aging, not listed:** Rigg Access 10652 (June 2026), 10616 (March 2026), Land and Sea Resources StudySmarter (August 2025 start).
+7. **No yield / blocked:** TTR, IRATA jobs (staff roles), Rigg-Access (no new rope ad), GEV Recruitee (slug rename only), Groupe NA / Muehlhan / StS feeds (non-rope), emploi-cordiste (0 parsed), Indeed/LinkedIn/JobLeads blocked, abseiltechnieken.nl 403. Web searches NL/DE/UK/ES/NO produced no unseen live rope ad (Bilfinger Rotterdam, Fender, KAEFER Bremen already in ledger).
+- Ledger after run: 2,017 rows (893 live / 1,020 closed / 54 unverified / 50 expired-deadline).
