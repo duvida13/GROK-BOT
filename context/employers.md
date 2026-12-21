@@ -713,3 +713,10 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - 2026-12-19 Extreme Group (Porto, PT) — net-empregos.com/15824824/alpinista-industrial — Portuguese-language Alpinista Industrial ad dated 19 Aug 2026; net-empregos bot check blocks verification; candidate to re-check manually (PT native fits).
 
 - 2026-12-20: Rigg-Access /jobs/ ids 10706 (WTG techs Europe), 10712 (SG G4 UK offshore 2027), 10710 (blade repair Australia) seen; not rope-access/Europe-L1 relevant. GEV Recruitee slug renamed (see learnings).
+
+
+## Added 2026-12-22
+- Acrobatica Ibérica (Spain; EdiliziAcrobatica group) — rope-access façade masonry; posts on Jobijoba ES (Valencia, Amés), €25.8k permanent.
+- AZV-Altmark Zeitarbeit (Germany) — agency; Industriekletterer/industrial cleaning, Schwarzheide; Jobijoba DE.
+- Interaction Expert (France, 44) — cordiste team-lead CDI on HelloWork.
+- C2 BTP Intérim (France, 92) — cordiste BTP CDD on HelloWork.

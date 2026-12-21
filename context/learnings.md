@@ -637,3 +637,12 @@
 6. **Aging, not listed:** Rigg Access 10652 (June 2026), 10616 (March 2026), Land and Sea Resources StudySmarter (August 2025 start).
 7. **No yield / blocked:** TTR, IRATA jobs (staff roles), Rigg-Access (no new rope ad), GEV Recruitee (slug rename only), Groupe NA / Muehlhan / StS feeds (non-rope), emploi-cordiste (0 parsed), Indeed/LinkedIn/JobLeads blocked, abseiltechnieken.nl 403. Web searches NL/DE/UK/ES/NO produced no unseen live rope ad (Bilfinger Rotterdam, Fender, KAEFER Bremen already in ledger).
 - Ledger after run: 2,017 rows (893 live / 1,020 closed / 54 unverified / 50 expired-deadline).
+
+
+## 2026-12-22 (Tuesday, CH/AT long-tail)
+1. **HelloWork:** curl_cffi `chrome124`/`chrome120`/`chrome131` now get Cloudflare 403 on every detail page; `safari17_0` and `firefox133` return 200. recheck.py now uses safari17_0 for hellowork (3 threads, no 403s). Search pages still work with chrome124.
+2. **Re-check:** 947 live/unverified rows + 392 HelloWork retried. 11 HelloWork closed (Annecy 85781165, which was listed 21 Dec, plus PROMAN Le Havre/Lille/Paris 7e/Nantes silo, re-issued today as 86687369/86685926/86686259/86686154). 11 Cowstail UK/IE trade ads expired (deadline 21 Dec). Matching Marines Rotterdam 404, StS UK pages gone.
+3. **New:** Eiffage couvreur cordiste IDF, C2 BTP Antony, Interaction Expert chef d'équipe, Acrobatica Ibérica Valencia + Amés (Jobijoba ES), AZV-Altmark Schwarzheide (aging). PROMAN Le Havre listed as REPOSTED (it was listed 18 Dec). The other PROMAN re-ids were logged quietly.
+4. **CH/AT:** JobScout24, jobs.ch, emploisuisse, abalone, valais4you, finest-jobs (Wien) and stellenanzeigen all returned 404/410/expired. Bellini Bern (jobscout24 b4130e39) is already in the ledger. Jooble/Expertini/nottinghamjobs got Cloudflare 403.
+5. **No yield:** OEG (645 G4 wind techs and 637 are non-rope or already known), Rigg (10684 L3, 10706 non-rope, both logged), GEV (known), Muehlhan RSS (wind/HV techs, non-rope), Cowstail (1 India L3), IRATA (staff roles), ANETVA (top cards already in ledger), finn.no hits (Tau = place name, expired).
+- Ledger after run: 2,035 rows (881 live / 1,035 closed / 58 unverified / 61 expired-deadline).
