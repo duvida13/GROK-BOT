@@ -720,3 +720,9 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - AZV-Altmark Zeitarbeit (Germany) — agency; Industriekletterer/industrial cleaning, Schwarzheide; Jobijoba DE.
 - Interaction Expert (France, 44) — cordiste team-lead CDI on HelloWork.
 - C2 BTP Intérim (France, 92) — cordiste BTP CDD on HelloWork.
+
+## Added 2026-12-23
+- Western Lightning Ltd (Kingskerswell, Devon, UK): lightning protection + height safety; trainee 'rope access prospects' ad on Jobijoba UK (a6c84f80). No own careers page found.
+- Grupo Eosol / Eosol Group (ES): wind O&M; Reparador de palas con IRATA (Pamplona) and Técnico Inspección LPS (7 cities) on Jobijoba ES (3c80eec6, 19353fdb). Employer careers page not located.
+- Tecnorenova (ES): careers feed https://tecnorenova.com/ofertas-empleo/feed/ (RSS); 2026-12-23 shows only jefes de obra, administrativo, técnicos eléctricos/mecánicos, no IRATA ad.
+- Jobijoba list pages: https://www.jobijoba.<tld>/query/?what=<q>&sort=date&page=N (es, de, nl, be, co.uk, it, pt, com; fr returns 404).
