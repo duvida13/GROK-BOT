@@ -726,3 +726,9 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Grupo Eosol / Eosol Group (ES): wind O&M; Reparador de palas con IRATA (Pamplona) and Técnico Inspección LPS (7 cities) on Jobijoba ES (3c80eec6, 19353fdb). Employer careers page not located.
 - Tecnorenova (ES): careers feed https://tecnorenova.com/ofertas-empleo/feed/ (RSS); 2026-12-23 shows only jefes de obra, administrativo, técnicos eléctricos/mecánicos, no IRATA ad.
 - Jobijoba list pages: https://www.jobijoba.<tld>/query/?what=<q>&sort=date&page=N (es, de, nl, be, co.uk, it, pt, com; fr returns 404).
+
+## Added 2026-12-24
+- Acrobatica France / Luxembourg (EdiliziAcrobatica group): CDI cordiste urbain, couvreur/zingueur and chef d'équipe ads on HelloWork, posted 23 Dec (Marseille, Toulouse, Nice, Paris, Mauguio, Perpignan, Luxembourg).
+- Domestiko.com (ES lead board): "Operarios/as trabajos verticales (Oviedo)" on Jobijoba ES; most other Domestiko cards are lead-gen.
+- Vertical Edilizia in Fune (Cagliari, IT): Operatori su Fune, apply verticalcagliari.risorse@gmail.com; Jobijoba IT.
+- Edilfuni srl (Roma, IT): Operatore su fune, re-posted 21 Dec on Jobijoba IT.
