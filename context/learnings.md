@@ -297,6 +297,7 @@
 6. Best English + cert fit: **Fender NL** → Future Services BE → Bidvest IE → Gridinta → Sky-Access NL → StS UK→NO → ACTUAL Geneva (if FR OK) → Alpinjet PL (EN) → YEES PL (blade hard stretch) → BLADE POWER RO (blade stretch) → Swire/RAS blade → SPIE Wind → Davai DK → Rebteknikeren → Morson Plater (thru 16 Oct) → AlpAccess RO if L2 stretch OK (**deadline 11 Oct**).
 
 ## 2026-10-01 (Thursday)
+
 1. **ANETVA** still the ES yield engine: Descuelgue + Eix cards **re-dated 1 Oct 2026**.
 2. **Thursday IE/CZ/PT/LV long-tail paid:** **GSSP PT** NEW IRATA L1 Europe projects (best PT IRATA fit); **Tinta Viva Lisboa** NEW alpinista (1 Oct); **PAVOUCI CZ** NEW IRATA L1–L3 EN form; **ED-HEIGHT** + **Raamar** Praha height/IČO. Bidvest Dublin + zlana + PT Net-Empregos cluster Still Live. Aerones Workable **429** → Unverified. Agua-Clean / DZP Watch only. No new LV-local employer vacancy.
 3. **Core NEW (FR):** TTA Le Havre (214NSGJ, débutant OK); Services Voltige/Groupe NA La Rochelle CDI + nuclear stretch; MOTIV Loches **CQP Initial**; ADEQUAT Toulouse chef (stretch).
