@@ -732,3 +732,11 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Domestiko.com (ES lead board): "Operarios/as trabajos verticales (Oviedo)" on Jobijoba ES; most other Domestiko cards are lead-gen.
 - Vertical Edilizia in Fune (Cagliari, IT): Operatori su Fune, apply verticalcagliari.risorse@gmail.com; Jobijoba IT.
 - Edilfuni srl (Roma, IT): Operatore su fune, re-posted 21 Dec on Jobijoba IT.
+
+## Added 2026-12-25
+- Trabajosverticales (ES poster on Jobijoba, employer not named): "Oficial trabajos verticales (Palma)", posted 23 Dec (Jobijoba ES 06790e20).
+- ACCES VERTICAL / ACCÉS GROUP (ES): "Técnico/a en trabajos verticales (Lérida)" on Jobijoba ES (9212c884, mirror 6d0b3661), posted 22-23 Dec; company already known from the Palma InfoJobs ad.
+- Reed Specialist Recruitment (UK, Leeds): "IRATA Rope Access - Mechanical Positions" on nottinghamjobs.co.uk 225927209, posted 11 Dec, valid to 10 Jan.
+- Duoquota Srls (Catania, IT): Operatori su fune / muratori on Jobijoba IT (b61d5ed6), posted 24 Dec.
+- EURALPIN CONSTRUCT SRL (București, RO): alpinisti utilitari on romjob (503hg2ie) and OLX.ro (IDlcdhg), posted 21-23 Dec.
+- Net-Empregos list pages load (acesso-cordas category) but detail pages redirect to the nechk.html bot check.
