@@ -740,3 +740,9 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Duoquota Srls (Catania, IT): Operatori su fune / muratori on Jobijoba IT (b61d5ed6), posted 24 Dec.
 - EURALPIN CONSTRUCT SRL (București, RO): alpinisti utilitari on romjob (503hg2ie) and OLX.ro (IDlcdhg), posted 21-23 Dec.
 - Net-Empregos list pages load (acesso-cordas category) but detail pages redirect to the nechk.html bot check.
+
+
+## Added 2026-12-26
+- Eficca — Córdoba, Spain. Trabajos verticales (cornices, cleaning, AC installation). Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/6b74329633143874eeb8e1d176645744
+- Vertical Granollers SL — Granollers, Spain, via InfoJobs Assistance. Oficial de trabajos verticales, permanent, façade rehabilitation. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/f7b2d5e0d0d810ae54fb12d3acff21d3
+- TrabajosVerticalesSL — Lleida. Técnico/a en trabajos verticales, posted 21 Dec. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/910013d63e6832e3614438e84f8d70c2
