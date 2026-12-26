@@ -746,3 +746,7 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Eficca — Córdoba, Spain. Trabajos verticales (cornices, cleaning, AC installation). Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/6b74329633143874eeb8e1d176645744
 - Vertical Granollers SL — Granollers, Spain, via InfoJobs Assistance. Oficial de trabajos verticales, permanent, façade rehabilitation. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/f7b2d5e0d0d810ae54fb12d3acff21d3
 - TrabajosVerticalesSL — Lleida. Técnico/a en trabajos verticales, posted 21 Dec. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/910013d63e6832e3614438e84f8d70c2
+
+## Added 2026-12-27
+- CIMENTALCAYU — Murcia, Spain. Operario de Trabajos Verticales: vertical/height work, slope support (bolts, anchors, mesh), shotcrete. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/ece73074131f4397f79f47fb67788df1
+- Employer not named (via Generalitat Valenciana) — Vall de Uxó, Spain. Pintor/a oficial de 1ª en trabajos verticales, descuelgue, 5 years' painting. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/c937ef88a65707bcaa54661e7f09a4d7
