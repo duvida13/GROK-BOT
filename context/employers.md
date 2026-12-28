@@ -750,3 +750,12 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 ## Added 2026-12-27
 - CIMENTALCAYU — Murcia, Spain. Operario de Trabajos Verticales: vertical/height work, slope support (bolts, anchors, mesh), shotcrete. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/ece73074131f4397f79f47fb67788df1
 - Employer not named (via Generalitat Valenciana) — Vall de Uxó, Spain. Pintor/a oficial de 1ª en trabajos verticales, descuelgue, 5 years' painting. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/c937ef88a65707bcaa54661e7f09a4d7
+
+## Added 2026-12-29
+- Construcciones y Reformas Iris — Valladolid, Spain. Oficial en trabajos verticales (height work + roofing). Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/be2d75cd1aed922a81566b9c601fd60e
+- Die Industriekletterer GmbH — Dresden, Germany. Industriekletterer / Höhenarbeiter (roof, façade, glass cleaning, banners; Level 1 course a plus). Jobijoba copy: https://www.jobijoba.de/detailanzeige/9/0315ac8fe7e2e889ccc7c6f3e81dff9c
+- Ras Intérim — France (Lyon, Bourg-Achard). Cordiste agency cards on Jobijoba.com (/fr/annonce/54/...).
+- das team ag — Lausanne, Switzerland. Cordiste vitrier (rope window/façade cleaning; IRATA/CQP within 3 years). Jobijoba CH copy: https://www.jobijoba.ch/detailanzeige/93/98944a05e7558fc312b14f0d01e11b17
+- Anticimex GmbH — Wien, Austria. Projektmitarbeiter Taubenabwehr / Industriekletterer (StepStone-sourced). Jobijoba AT copy: https://www.jobijoba.at/detailanzeige/95/d62519a313c176fda2543c6562374f3e
+- JobAdvice Swiss GmbH — recruiter mirroring Geo-Hoehenarbeit Grabs Industriekletterer ad on Jobijoba CH (redirect cards only).
+- Feed notes: Jobijoba CH (https://www.jobijoba.ch/query/?what=Industriekletterer&sort=date, also cordiste) and Jobijoba AT (what=Industriekletterer) are the working CH/AT long-tail sources; most CH cards are /redirect/offer/ partner links, with detail pages only for Job-Room and some agencies. SIMACEK's old job.simacek.at j548 page returns 410; the 19 Dec posting is on Jobijoba AT (756c0aa2). karriere.at search has no cards in its HTML; StepStone search returns a bot page.
