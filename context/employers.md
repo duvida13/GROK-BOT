@@ -759,3 +759,8 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Anticimex GmbH — Wien, Austria. Projektmitarbeiter Taubenabwehr / Industriekletterer (StepStone-sourced). Jobijoba AT copy: https://www.jobijoba.at/detailanzeige/95/d62519a313c176fda2543c6562374f3e
 - JobAdvice Swiss GmbH — recruiter mirroring Geo-Hoehenarbeit Grabs Industriekletterer ad on Jobijoba CH (redirect cards only).
 - Feed notes: Jobijoba CH (https://www.jobijoba.ch/query/?what=Industriekletterer&sort=date, also cordiste) and Jobijoba AT (what=Industriekletterer) are the working CH/AT long-tail sources; most CH cards are /redirect/offer/ partner links, with detail pages only for Job-Room and some agencies. SIMACEK's old job.simacek.at j548 page returns 410; the 19 Dec posting is on Jobijoba AT (756c0aa2). karriere.at search has no cards in its HTML; StepStone search returns a bot page.
+
+## Added 2026-12-30
+- MC Vertiwork S.L.U. — Valencia, Spain. Rope work on façades, courtyards, downpipes and roofs; experience not required. https://jobtoday.com/es/trabajo/operario-a-de-trabajos-verticales-con-cuerdas-46Egzw
+- FUN-I Building — Acireale/Catania, Italy. Experienced rope worker/mason. Jobijoba copy: https://www.jobijoba.it/annunci-di-lavoro/13/14be76ef6e73ef8501f65b906c9d35ed
+- Swire Renewable Energy — 2027 season blade technician ads in UK/EU and Nordics, via feed https://jobs.swire-re.com/api/offers/
