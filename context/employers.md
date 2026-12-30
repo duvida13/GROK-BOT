@@ -764,3 +764,9 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - MC Vertiwork S.L.U. — Valencia, Spain. Rope work on façades, courtyards, downpipes and roofs; experience not required. https://jobtoday.com/es/trabajo/operario-a-de-trabajos-verticales-con-cuerdas-46Egzw
 - FUN-I Building — Acireale/Catania, Italy. Experienced rope worker/mason. Jobijoba copy: https://www.jobijoba.it/annunci-di-lavoro/13/14be76ef6e73ef8501f65b906c9d35ed
 - Swire Renewable Energy — 2027 season blade technician ads in UK/EU and Nordics, via feed https://jobs.swire-re.com/api/offers/
+
+## Added 2026-12-31
+- NGE Fondations — Drap (06), France. Geotechnical rope work (drilling, anchoring, scaling). Jobijoba copy: https://www.jobijoba.com/fr/annonce/54/52f815afa1860cbb766dce5198709af0
+- Fiderim Basse-Terre — Guadeloupe (overseas France). Temp cordiste. Jobijoba copy: https://www.jobijoba.com/fr/annonce/54/6ce184ae42fe2420d9d5b32edeac7e76
+- SIA Telpro Solutions — Rīga, Latvia. Telecom mast/antenna installation at height. ss.lv: https://www.ss.lv/msg/lv/work/are-required/climber/cgkejg.html
+- Sofitex (Esch-sur-Alzette, Luxembourg) — temp agency with a cordiste ad on moovijob.lu (Cloudflare 403; watch only).
