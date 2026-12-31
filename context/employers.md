@@ -770,3 +770,8 @@ Growing list of firms that hire rope access in Europe. Memory only — never inv
 - Fiderim Basse-Terre — Guadeloupe (overseas France). Temp cordiste. Jobijoba copy: https://www.jobijoba.com/fr/annonce/54/6ce184ae42fe2420d9d5b32edeac7e76
 - SIA Telpro Solutions — Rīga, Latvia. Telecom mast/antenna installation at height. ss.lv: https://www.ss.lv/msg/lv/work/are-required/climber/cgkejg.html
 - Sofitex (Esch-sur-Alzette, Luxembourg) — temp agency with a cordiste ad on moovijob.lu (Cloudflare 403; watch only).
+
+## Added 2027-01-01
+- Servicios Verticales Carmona — Sevilla, Spain. Rope-access façade and building rehabilitation; hiring experienced oficiales. Jobijoba copy: https://www.jobijoba.es/oferta-empleo/69/9fefab47f9f3366af318a5595ec6c1bf
+- KAEFER Iberia Servicios Industriales — Spain (Cádiz). Industrial rope access (insulation, scaffolding, rope work); IRATA L3 ad on a LinkedIn public guest page: https://es.linkedin.com/jobs/view/irata-l3-at-kaefer-servicios-industriales-4503846525
+- Feed note: jobbsafari.no mirrors Norwegian tilkomst ads long after they close. Treat 'søknadsperioden er avsluttet' as closed.
